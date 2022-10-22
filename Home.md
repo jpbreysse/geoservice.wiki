@@ -14,7 +14,12 @@ Name, Area
 
 Features
 - Data display on the map for an area
-- 
+- distance to a type of venue from an area / areapoint
+school distance from point 1
+- comparing new venue localisation distance to areapoint/many area point
+- comparing for an area point access to many service and score it
+
+
 
 
 
