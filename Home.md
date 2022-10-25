@@ -3,8 +3,10 @@ Welcome to the geoservice wiki!
 Model
 - Area with localisation
 Ex: city, region...
+Ex: Paris, haute Savoie, Boege
 - AreaPoint with localisation
 specific point in an area
+Ex: Chemin de Fellieres
 - Venue with localisation
 Ex: School, Doctor
 - VenueType
